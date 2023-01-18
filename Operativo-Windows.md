@@ -6,9 +6,9 @@ La palabra Windows se deriva de la palabra ventana y se refiere a una estructura
 
 El software es activado al momento de encender el hardware, es decir, al momento de encender una computadora o dispositivo. Después de iniciar sesión, el usuario puede realizar una serie de tareas y acciones en la computadora a través del sistema operativo, como administrar varios programas o instalar nuevos dispositivos.
 
-**Características del Sistema Operativo Windows **
+Características del Sistema Operativo Windows
 Íconos
-Escritorio 
+Escritorio __
 Botón de inicio 
 Barra de tareas 
 Menú 
