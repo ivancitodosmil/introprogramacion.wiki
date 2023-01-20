@@ -7,7 +7,6 @@ Son importantes, porque te permiten interactuar y darle órdenes al computador. 
 Si desea adentrarse al tema de Sistemas Operativos proceda a dirigirse al link del Sistema Operativo del cual desea conocer [Windows](https://github.com/ivancitodosmil/introprogramacion/wiki/Sistema-Operativo-Windows), [Linux](https://github.com/ivancitodosmil/introprogramacion/wiki/Sistema-Operativo-Linux), [MacOs](https://github.com/ivancitodosmil/introprogramacion/wiki/Sistema-Operativo-macOs).
 
 ![](https://www.ibiscomputer.com/images/2019/01/12/3sistemas-operativos-mas-extendidos.png)
-
 ### Sistemas de Información
 Se llama sistema de información (SI) a un conjunto de datos y elementos que interaccionan entre sí y que tienen un fin específico que, en general, tiene que ver con satisfacer una necesidad. Por ejemplo: El manejo de la base de datos de una biblioteca. 
 
