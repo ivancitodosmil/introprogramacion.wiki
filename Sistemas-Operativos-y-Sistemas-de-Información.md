@@ -12,6 +12,6 @@ Se llama sistema de información (SI) a un conjunto de datos y elementos que int
 
 Los sistemas de información deben ser eficientes y de fácil ejecución porque procesan y almacenan una gran cantidad de datos. Estos datos son cargados, de forma automática o manual, en un soporte físico o digital y son usados para producir información que es útil para la ejecución de determinada actividad u objetivo. Toda empresa u organización, sea en el área de la medicina, los negocios, la química o las ciencias sociales, utiliza un sistema de información. 
 
-Proceda a dirigirse al siguiente link si desea conocer los tipos de sistemas de información.
+Proceda a dirigirse al siguiente link si desea conocer los tipos de sistemas de información [Tipos](https://github.com/ivancitodosmil/introprogramacion/wiki/Tipos-de-Sistemas-de-Informaci%C3%B3n).
 ![](https://gamerpc.es/wp-content/uploads/2021/10/sistema-de-informacion.jpeg)
 
