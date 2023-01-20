@@ -3,7 +3,7 @@
 ## 1. Sistemas de procesamiento de transacciones 
 
 Los sistemas de procesamiento de transacciones (TPS por sus siglas en inglés) son los sistemas empresariales básicos que sirven al nivel operacional de la organización. Un sistema de procesamiento de transacciones es un sistema computarizado que realiza y registra las transacciones rutinarias diarias necesarias para el funcionamiento de la empresa. 
-![](https://www.tecnologias-informacion.com/ecom2.jpeg)
+![](https://cdn.goconqr.com/uploads/node/image/74752931/desktop_a6f00ad6-72c0-45d2-a7ab-910bc070dd62.jpg)
 
 ## 2. Sistemas de control de procesos de negocio 
 
