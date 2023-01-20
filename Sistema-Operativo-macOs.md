@@ -1,5 +1,12 @@
-## ¿De Qué Trata?
+# Sistema Operativo MacOs
+### ¿De Qué Trata?
 ![](https://vietnix.vn/wp-content/uploads/2022/10/he-dieu-hanh-macos-1.webp)
 
 macOS es un sistema operativo diseñado por Apple que está instalado en todos los equipos creados por la compañía Apple Inc., y son conocidos generalmente como Mac. El sistema operativo es aquello que te permite realizar todas las tareas en un computador, como jugar, escuchar música, ver y editar imágenes, entre muchas otras cosas. A diferencia del sistema operativo Windows que puede ser usado en equipos de diferentes fabricantes ( DELL, Lenovo, etc), macOS está diseñado específicamente para computadores fabricados por Apple. Esto implica que el hardware y el software son totalmente compatibles, por este motivo el ordenador tiene un mejor funcionamiento y puede procesar información más rápido.
 
+La ventaja más importante de MacOS es sin dudas su rendimiento. Esto es debido a que el sistema se diseña en torno a un software específico. Cualquiera de los modelos de Macintosh que elijas tendrá un rendimiento óptimo en cada uno de sus componentes. También en términos de estabilidad MacOS es un sistema operativo brillante. En esto tiene que ver el sistema de actualizaciones, que te permite tener tu equipo siempre al día y con lo último en software. MacOS es un sistema que se lleva realmente bien con los gestos. Para ello cuenta con trackpad, que puede ser integrado o externo, el cual te permite usar prácticamente todo el equipo con unos pocos movimientos.
+
+### Historia
+
+![](https://static.k-tuin.com/media/blog/Historia_y_evoluci_n_del_Mac_hasta_nuestros_d_as_1.png)
+La primera versión que utilizó el nombre de MacOS fue la 7.6, en 1997. Antes de esa fecha, se lanzaron distintas versiones, denominadas “sistemas”, que establecieron las bases del sistema operativo, y se fueron introduciendo mejoras y cambios desde sistema 1 (1984) hasta sistema 7 (1991). En estas versiones de Mac OS System, Apple revolucionó la industria de la informática personal, creando un interfaz gráfico, con iconos y el uso de diferentes tipografías. Sin embargo, uno de sus grandes problemas es que no estaba implementada la multitarea. En la versión sistema 7 llegó el color, lo que supuso un gran cambio, y ya requería un ordenador con disco duro, puesto que era demasiado grande. Las siguientes versiones lanzadas, Mac OS 8 (1997) y Mac OS 9 (1999), introdujeron un nuevo estilo visual, y sirvieron de transición hacia Mac OS X. En el año 2000 se presentó Mac OS X, donde se produjo un cambio radical hacia la nueva interfaz, denominada Aqua, dando lugar a un sistema operativo renovado y más moderno. A partir de este momento, las siguientes versiones se denominarían con el nombre de grandes felinos.
